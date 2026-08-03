@@ -2,10 +2,21 @@
 @import url('https://fonts.googleapis.com/css2?family=ABeeZee:ital@0;1&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=ABeeZee:ital@0;1&family=Abhaya+Libre:wght@400;500;600;700;800&display=swap');
 
+:root {
+    --primary-color: #111;
+    --secondary-color: #333;
+    --accent-color: #f1cf59;
+    --background-color: rgba(238, 238, 238, 1);
+    --text-color: #000;
+    --hover-color: #e0e0e0;
+    --font-main: "ABeeZee", sans-serif;
+    --font-serif: "Abhaya Libre", serif;
+}
+
 * {
     margin: 0;
     padding: 0;
-    font-family: "ABeeZee", sans-serif, "Abhaya Libre", serif;
+    font-family: var(--font-main), var(--font-serif);
 }
 
 /*-------------NAV---------------*/
@@ -42,7 +53,7 @@ header > nav {
     width: 100%;
     gap: 24px;                  
     align-items: center;
-    font-family: "ABeeZee", sans-serif;
+    font-family: var(--font-main), var(--font-serif);
     font-weight: 400;
     font-style: Regular;
     font-size: 12px;
@@ -138,7 +149,7 @@ a {
 
 .info {
     position: relative;       
-    font-family: "Abhaya Libre", serif;
+    font-family: var(--font-serif);
     font-weight: 400;
     font-style: Regular;
     line-height: 15px;
@@ -399,8 +410,8 @@ a {
 }
 
 .main-title {
-    font-family: "ABeeZee", sans-serif; 
-    font-size: 70px; 
+    font-family: var(--font-main);
+    font-size: 70px;
     font-weight: normal;
     color: #111;
     margin: 0 0 20px 0;
@@ -408,7 +419,7 @@ a {
 }
 
 .subtitle {
-    font-family: "ABeeZee", sans-serif;
+    font-family: var(--font-main);
     font-size: 18px;
     color: #333;
     line-height: 1.4;
@@ -448,7 +459,7 @@ a {
 
 /* Texto blanco sobre el mapa */
 .overlay-title {
-    font-family: "ABeeZee", sans-serif;
+    font-family: var(--font-main);
     font-size: 38px;
     color: #ffffff; 
     font-weight: normal;
@@ -458,7 +469,7 @@ a {
 
 /* --- BOTÓN BLANCO --- */
 .find-btn {
-    font-family: "ABeeZee", sans-serif;
+    font-family: var(--font-main);
     cursor: pointer;
     background-color: #ffffff;
     color: #333;
@@ -547,7 +558,7 @@ a {
 
 /* --- TÍTULO DE LA TARJETA --- */
 .card-title {
-    font-family: 'Segoe UI', sans-serif;
+    font-family: var(--font-serif);
     font-size: 28px;
     font-weight: 500;
     color: #111;
@@ -573,7 +584,7 @@ a {
 .pill-btn {
     background-color: #ffffff;
     color: #333;
-    font-family: 'Segoe UI', sans-serif;
+    font-family: var(--font-serif);
     font-size: 14px;
     font-weight: 600;
     padding: 12px 28px;
