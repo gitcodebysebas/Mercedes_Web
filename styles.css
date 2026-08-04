@@ -249,6 +249,7 @@ a {
     background-color: var(--background-color);
     width: 100%; 
     max-width: 636px; 
+    min-height: 557px;
     height: auto;
     height: 557px;
     border-radius: 15px;
@@ -277,7 +278,7 @@ a {
     .card-image {
         max-height: 200px; 
     }
-    .card-footer button.more-info-btn {
+    .card-footer a.more-info-btn {
         padding: 8px 16px;
         font-size: 12px;
     }
@@ -327,7 +328,7 @@ a {
 }
 
 /* --- Botón More info --- */
-.card-footer a.more-info-btn {
+.card-footer a {
     cursor: pointer;
     padding: 12px 24px;
     font-size: 14px;
@@ -340,15 +341,15 @@ a {
     margin-right: 40%;
 }
 
-.card-footer a.more-info-btn:hover {
+.card-footer a:hover {
     background-color: #f5f5f5; 
 }
 
 @media (max-width: 580px){
-    .a.more-info-btn {
+    .card-footer a {
         align-items: center;
         justify-content: center;
-        margin-left: 20px;
+        margin-left: 100px;
     }
 }
 
