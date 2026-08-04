@@ -58,7 +58,7 @@ header > nav {
 }
 
 .nav-list li {
-    transform: 0.8s;
+    transition: 0.8s;
 }
 
 .nav-list li:hover {
@@ -76,7 +76,7 @@ header > nav {
     width: 30px;
     height: 30px;
     cursor: pointer;
-    transform: 0.8s;
+    transition: 0.8s;
     
 }
 
