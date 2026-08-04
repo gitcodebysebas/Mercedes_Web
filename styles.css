@@ -3,12 +3,7 @@
 @import url('https://fonts.googleapis.com/css2?family=ABeeZee:ital@0;1&family=Abhaya+Libre:wght@400;500;600;700;800&display=swap');
 
 :root {
-    --primary-color: #111;
-    --secondary-color: #333;
-    --accent-color: #f1cf59;
     --background-color: rgba(238, 238, 238, 1);
-    --text-color: #000;
-    --hover-color: #e0e0e0;
     --font-main: "ABeeZee", sans-serif;
     --font-serif: "Abhaya Libre", serif;
 }
@@ -21,7 +16,7 @@
 
 /*-------------NAV---------------*/
 header {
-    background-color: rgba(238, 238, 238, 1);
+    background-color: var(--background-color);
     width: 100%;             
     max-width: 1440px;       
     margin: 0 auto;          
@@ -143,7 +138,7 @@ a {
     background-image: url(./Sources/mercedes_CLA.jpg);
     background-size: cover;
     background-position: center center; 
-    background-color: rgba(238, 238, 238, 1);
+    background-color: var(--background-color);
     margin: 0 auto;
 }
 
@@ -251,7 +246,7 @@ a {
 
 /* --- Estilos de la Card --- */
 .card {
-    background-color: rgba(238, 238, 238, 1);
+    background-color: var(--background-color);
     width: 100%; 
     max-width: 636px; 
     height: auto;
