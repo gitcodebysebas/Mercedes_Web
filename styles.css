@@ -6,12 +6,26 @@
     --background-color: rgba(238, 238, 238, 1);
     --font-main: "ABeeZee", sans-serif;
     --font-serif: "Abhaya Libre", serif;
+    --color-text-dark: #333;
+    --color-text-darker: #111;
+    --color-text-light: #666;
+    --color-text-gray: #555;
+    --color-text-muted: #a0a0a0;
+    --color-white: #ffffff;
+    --color-black: #000000;
+    --color-dark-gray: #4a4a4a;
+    --color-border: #ccc;
+    --color-hover: #f5f5f5;
+    --color-hover-gray: #e0e0e0;
+    --transition-fast: 0.2s ease;
+    --transition-base: 0.3s ease;
+    --transition-slow: 0.5s ease;
 }
 
 * {
     margin: 0;
     padding: 0;
-    font-family: var(--font-main), var(--font-serif);
+    font-family: var(--font-main);
 }
 
 /*-------------NAV---------------*/
@@ -48,7 +62,7 @@ header > nav {
     width: 100%;
     gap: 24px;                  
     align-items: center;
-    font-family: var(--font-main), var(--font-serif);
+    font-family: var(--font-main);
     font-weight: 400;
     font-style: Regular;
     font-size: 12px;
@@ -96,7 +110,7 @@ nav {
 }
 
 a {
-    color: black;
+    color: var(--color-black);
     font-weight: 600;
     text-transform: capitalize;
     text-decoration: none;
@@ -157,7 +171,7 @@ a {
 
 .info > h1 {
     font-size: 32px;
-    color: #ffffff;
+    color: var(--color-white);
     margin: 0 0 15px 0;
     width: 100%;
     gap: 10px;
@@ -165,12 +179,12 @@ a {
 }
 
 .info > p {
-    font-size: 20px;
+    font-size: 16px;
     width: 202px;
     height: 15px;
     gap: 10px;
     opacity: 1;
-    color: #ffffff;
+    color: var(--color-white);
     margin-top: 20px;
 }
 
@@ -179,6 +193,9 @@ a {
     #hero {
     padding: 40px;
     min-height: 380px;
+    }
+    .info {
+        min-width: 0;
     }
     .info h1 { 
         font-size: 36px; 
@@ -193,18 +210,20 @@ a {
     #hero {
     padding: 30px 20px;
     min-height: 300px;
-    justify-content: center;
+    justify-content: flex-start;
+    align-items: flex-end;
     }
     .info   { 
-        align-items: center;
+        min-width: 0;
+        width: 100%;
     }
     .info h1 { 
         font-size: 28px; 
-        text-align: center;
     }
     .info p  { 
-        font-size: 14px;
-        text-align: center;
+        font-size: 16px;
+        height: auto;
+        width: 100%;
     }
 }
 
@@ -212,17 +231,20 @@ a {
     #hero {
     padding: 30px 20px;
     min-height: 300px;
-    justify-content: center;
+    justify-content: flex-start;
+    align-items: flex-end;
     }
     .info   { 
-        align-items: center;
+        min-width: 0;
         justify-content: flex-end; 
     }
     .info h1 { 
         font-size: 28px; 
     }
     .info p  { 
-        font-size: 14px; 
+        font-size: 16px; 
+        width: 100%;
+        height: auto;
     }
 }
 
@@ -258,8 +280,8 @@ a {
     display: flex;
     flex-direction: column; 
     justify-content: space-between;
-    box-shadow: 0px 6px 23px -15px rgba(0, 0, 0, 0.75);
-    transition: transform 0.5s ease; 
+    box-shadow: 0px 6px 23px -15px var(--color-black);
+    transition: var(--transition-slow); 
     margin: 20px 10px 10px 10px;
     gap: 30px;
     flex-wrap: wrap;
@@ -299,14 +321,14 @@ a {
 .card-header h2 {
     font-size: 24px;
     font-weight: 600;
-    color: #333;
+    color: var(--color-text-dark);
     margin: 0 0 10px 0; 
 }
 
 .card-header p.description {
     font-size: 16px;
     font-weight: 400;
-    color: #555;
+    color: var(--color-text-gray);
     margin: 0;
 }
 
@@ -335,23 +357,23 @@ a {
     padding: 12px 24px;
     font-size: 14px;
     font-weight: 500;
-    border: 1px solid #ccc;
-    border-radius: 20px; /* Bordes redondeados */
-    background-color: #fff; 
-    color: #333;
-    transition: background-color 0.3s ease;
+    border: 1px solid var(--color-border);
+    border-radius: 20px; 
+    background-color: var(--color-white); 
+    color: var(--color-text-dark);
+    transition: background-color var(--transition-base), transform var(--transition-fast);
     margin-right: 40%;
     white-space: nowrap; 
     display: inline-block;
 }
 
 .card-footer a:hover {
-    background-color: #f5f5f5; 
+    background-color: var(--color-hover); 
 }
 
 @media (max-width: 580px){
     .card-footer a {
-        display: incline-flex;
+        display: inline-flex;
         align-items: center;
         justify-content: center;
         margin: 0 auto; 
@@ -373,7 +395,7 @@ a {
     cursor: pointer;
     border: 2px solid transparent; 
     box-sizing: border-box; 
-    transition: transform 0.2s ease; 
+    transition: transform var(--transition-fast); 
 }
 
 .color-swatch:hover {
@@ -415,7 +437,7 @@ a {
     font-family: var(--font-main);
     font-size: 70px;
     font-weight: normal;
-    color: #111;
+    color: var(--color-text-darker);
     margin: 0 0 20px 0;
     line-height: 1.1;
 }
@@ -423,7 +445,7 @@ a {
 .subtitle {
     font-family: var(--font-main);
     font-size: 18px;
-    color: #333;
+    color: var(--color-text-dark);
     line-height: 1.4;
     margin: 0;
 }
@@ -463,7 +485,7 @@ a {
 .overlay-title {
     font-family: var(--font-main);
     font-size: 38px;
-    color: #ffffff; 
+    color: var(--color-white); 
     font-weight: normal;
     margin: 0;
     line-height: 1.2;
@@ -473,18 +495,18 @@ a {
 .find-btn {
     font-family: var(--font-main);
     cursor: pointer;
-    background-color: #ffffff;
-    color: #333;
+    background-color: var(--color-white);
+    color: var(--color-text-dark);
     padding: 15px 30px;
     font-size: 14px;
     font-weight: bold;
     border: none;
     border-radius: 50px;
-    transition: background-color 0.3s ease, transform 0.2s ease;
+    transition: background-color var(--transition-base);
 }
 
 .find-btn:hover {
-    background-color: #e0e0e0;
+    background-color: var(--color-hover-gray);
     transform: scale(1.05);
 }
 
@@ -528,7 +550,7 @@ a {
 }
 
 .slider-track::-webkit-scrollbar-track {
-    background: #e0e0e0; 
+    background: var(--color-hover-gray); 
     border-radius: 10px;
     margin: 0 40px; 
 }
@@ -563,7 +585,7 @@ a {
     font-family: var(--font-serif);
     font-size: 28px;
     font-weight: 500;
-    color: #111;
+    color: var(--color-text-darker);
     margin: 0;
     padding-bottom: 20px;
 }
@@ -584,8 +606,8 @@ a {
 
 /* --- PILL BTN --- */
 .pill-btn {
-    background-color: #ffffff;
-    color: #333;
+    background-color: var(--color-white);
+    color: var(--color-text-dark);
     font-family: var(--font-serif);
     font-size: 14px;
     font-weight: 600;
@@ -593,12 +615,12 @@ a {
     border: none;
     border-radius: 50px; 
     cursor: pointer;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
-    transition: transform 0.2s ease, background-color 0.2s ease;
+    box-shadow: 0 2px 5px var(--color-black); 
+    transition: transform var(--transition-fast), background-color var(--transition-base);
 }
 
 .pill-btn:hover {
-    background-color: #f5f5f5;
+    background-color: var(--color-hover);
     transform: translateY(-2px);
 }
 
@@ -629,7 +651,7 @@ a {
 
 .redtentation-content {
     max-width: 450px; 
-    color: #ffffff; 
+    color: var(--color-white); 
 }
 
 .redtentation-content h3 {
@@ -653,7 +675,7 @@ a {
     justify-content: space-between;
     padding: 100px 10%;
     gap: 60px; 
-    background-color: #ffffff;
+    background-color: var(--color-hover);
     box-sizing: border-box;
 }
 
@@ -665,7 +687,7 @@ a {
 .maybach-text h3 {
     font-size: 38px;
     font-weight: 500;
-    color: #333;
+    color: var(--color-text-dark);
     line-height: 1.2;
     margin-bottom: 25px;
     margin-top: 0;
@@ -673,7 +695,7 @@ a {
 
 .maybach-text p {
     font-size: 14px;
-    color: #666;
+    color: var(--color-text-light);
     line-height: 1.6;
     margin-bottom: 40px;
 }
@@ -683,20 +705,20 @@ a {
     padding: 12px 35px;
     font-size: 14px;
     font-weight: 600;
-    color: #333;
+    color: var(--color-text-dark);
     background-color: transparent;
-    border: 2px solid #333;
+    border: 2px solid var(--color-text-dark);
     border-radius: 50px; 
     cursor: pointer;
-    transition: all 0.3s ease; 
+    transition: all var(--transition-base); 
 }
 
 /* Efecto Hover del Botón */
 .pill-btn-2:hover {
-    background-color: #333;
-    color: #ffffff;
+    background-color: var(--color-text-dark);
+    color: var(--color-white);
     transform: translateY(-2px); 
-    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    box-shadow: 0 5px 15px var(--color-black);
 }
 
 .maybach-image {
@@ -741,7 +763,7 @@ a {
 
 /* --- PRE-FOOTER --- */
 .pre-footer-cta {
-    background-color: #4a4a4a;
+    background-color: var(--color-dark-gray);
     padding: 40px 10%;
 }
 
@@ -755,7 +777,7 @@ a {
 }
 
 .cta-content p {
-    color: #ffffff;
+    color: var(--color-white);
     font-size: 16px;
     line-height: 1.5;
     margin: 0;
@@ -763,25 +785,25 @@ a {
 }
 
 .cta-btn {
-    background-color: #ffffff;
-    color: #000000;
+    background-color: var(--color-white);
+    color: var(--color-black);
     border: none;
     padding: 12px 30px;
     border-radius: 30px;
     font-weight: 500;
     cursor: pointer;
     white-space: nowrap;
-    transition: background-color 0.3s ease;
+    transition: background-color var(--transition-base);
 }
 
 .cta-btn:hover {
-    background-color: #e0e0e0;
+    background-color: var(--color-hover-gray);
 }
 
 /* --- FOOTER PRINCIPAL --- */
 .main-footer {
-    background-color: #000000;
-    color: #ffffff;
+    background-color: var(--color-dark-gray);
+    color: var(--color-white);
     padding: 80px 10% 40px;
     position: relative;
 }
@@ -800,7 +822,7 @@ a {
 }
 
 .newsletter-section .subtitle {
-    color: #a0a0a0;
+    color: var(--color-text-muted);
     font-size: 14px;
     margin-bottom: 30px;
 }
@@ -808,7 +830,7 @@ a {
 /* El truco del formulario tipo píldora */
 .newsletter-form {
     display: flex;
-    border: 1px solid #ffffff;
+    border: 1px solid var(--color-white);
     border-radius: 50px;
     padding: 4px;
     margin-bottom: 20px;
@@ -821,24 +843,24 @@ a {
     min-width: 0;
     background: transparent;
     border: none;
-    color: #ffffff;
+    color: var(--color-white);
     padding: 10px 20px;
     outline: none;
 }
 
 .newsletter-form input::placeholder {
-    color: #a0a0a0;
+    color: var(--color-text-muted);
 }
 
 .newsletter-form button {
-    background-color: #ffffff;
-    color: #000000;
+    background-color: var(--color-white);
+    color: var(--color-black);
     border: none;
     padding: 12px 35px;
     border-radius: 50px;
     font-weight: 500;
     cursor: pointer;
-    transition: opacity 0.3s ease;
+    transition: opacity var(--transition-base);
 }
 
 .newsletter-form button:hover {
@@ -862,13 +884,13 @@ a {
     align-items: center;
     gap: 10px;
     font-size: 13px;
-    color: #a0a0a0;
+    color: var(--color-text-muted);
     margin-bottom: 40px;
     cursor: pointer;
 }
 
 .privacy-checkbox a {
-    color: #ffffff;
+    color: var(--color-white);
     text-decoration: underline;
 }
 
@@ -880,14 +902,14 @@ a {
 }
 
 .social-icons a {
-    color: #ffffff;
+    color: var(--color-white);
     text-decoration: none;
     font-size: 14px;
-    transition: color 0.3s ease;
+    transition: color var(--transition-base);
 }
 
 .social-icons a:hover {
-    color: #a0a0a0;
+    color: var(--color-text-muted);
 }
 
 /* --- Columnas de Enlaces --- */
@@ -916,14 +938,14 @@ a {
 }
 
 .footer-column ul li a {
-    color: #a0a0a0;
+    color: var(--color-text-muted);
     text-decoration: none;
     font-size: 14px;
-    transition: color 0.3s ease;
+    transition: color var(--transition-base);
 }
 
 .footer-column ul li a:hover {
-    color: #ffffff;
+    color: var(--color-white);
 }
 
 /* --- Botón Volver Arriba --- */
@@ -933,8 +955,8 @@ a {
     right: 40px;
     width: 45px;
     height: 45px;
-    background-color: #ffffff;
-    color: #000000;
+    background-color: var(--color-white);
+    color: var(--color-black);
     border-radius: 50%;
     display: flex;
     justify-content: center;
@@ -942,7 +964,7 @@ a {
     text-decoration: none;
     font-weight: bold;
     font-size: 18px;
-    transition: transform 0.3s ease;
+    transition: transform var(--transition-base);
 }
 
 .back-to-top:hover {
