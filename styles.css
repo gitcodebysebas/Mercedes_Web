@@ -102,7 +102,6 @@ header > nav {
 }
 
 nav {
-    width: 1440px;
     height: 50px;
     padding-bottom: 1px;
     opacity: 1;
@@ -582,7 +581,7 @@ a {
 
 /* --- TÍTULO DE LA TARJETA --- */
 .card-title {
-    font-family: var(--font-serif);
+    font-family: var(--font-main);
     font-size: 28px;
     font-weight: 500;
     color: var(--color-text-darker);
@@ -608,7 +607,7 @@ a {
 .pill-btn {
     background-color: var(--color-white);
     color: var(--color-text-dark);
-    font-family: var(--font-serif);
+    font-family: var(--font-main);
     font-size: 14px;
     font-weight: 600;
     padding: 12px 28px;
@@ -802,7 +801,7 @@ a {
 
 /* --- FOOTER PRINCIPAL --- */
 .main-footer {
-    background-color: var(--color-dark-gray);
+    background-color: var(--color-black);
     color: var(--color-white);
     padding: 80px 10% 40px;
     position: relative;
