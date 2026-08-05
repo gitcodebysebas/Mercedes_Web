@@ -25,6 +25,7 @@
 * {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
     font-family: var(--font-main);
 }
 
@@ -101,7 +102,7 @@ header > nav {
     transform: scale(1.05);    
 }
 
-nav {
+nav {   
     height: 50px;
     padding-bottom: 1px;
     opacity: 1;
